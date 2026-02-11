@@ -1,0 +1,718 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Aurora Nabila Busra | Portfolio</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@300;400;600;700&display=swap');
+        
+        :root {
+            --accent: #6366f1;
+            --accent-light: #818cf8;
+            --bg-dark: #0f172a;
+        }
+
+        body {
+            font-family: 'Plus Jakarta Sans', sans-serif;
+            scroll-behavior: smooth;
+            background-color: var(--bg-dark);
+            color: #f1f5f9;
+        }
+
+        .gradient-text {
+            background: linear-gradient(to right, #818cf8, #c084fc);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+        }
+
+        .nav-link::after {
+            content: '';
+            display: block;
+            width: 0;
+            height: 2px;
+            background: var(--accent);
+            transition: width .3s;
+        }
+
+        .nav-link:hover::after {
+            width: 100%;
+        }
+
+        .lang-badge {
+            background: rgba(99, 102, 241, 0.1);
+            border: 1px solid rgba(99, 102, 241, 0.2);
+            padding: 4px 12px;
+            border-radius: 99px;
+            font-size: 0.875rem;
+            color: #a5b4fc;
+        }
+
+        .glass-card {
+            background: rgba(30, 41, 59, 0.7);
+            backdrop-filter: blur(10px);
+            border: 1px solid rgba(255, 255, 255, 0.05);
+            transition: all 0.3s ease;
+            overflow: hidden;
+        }
+
+        .glass-card:hover {
+            border-color: rgba(99, 102, 241, 0.4);
+            transform: translateY(-5px);
+        }
+
+        .btn-doc {
+            display: inline-flex;
+            align-items: center;
+            gap: 8px;
+            background: rgba(99, 102, 241, 0.15);
+            color: #a5b4fc;
+            padding: 8px 16px;
+            border-radius: 12px;
+            font-size: 0.875rem;
+            font-weight: 600;
+            transition: all 0.2s;
+            border: 1px solid rgba(99, 102, 241, 0.3);
+        }
+
+        .btn-doc:hover {
+            background: var(--accent);
+            color: white;
+            box-shadow: 0 4px 12px rgba(99, 102, 241, 0.3);
+        }
+
+        .project-img {
+            width: 100%;
+            height: 200px;
+            object-fit: cover;
+            transition: transform 0.5s ease;
+        }
+
+        .glass-card:hover .project-img {
+            transform: scale(1.1);
+        }
+
+        
+        .timeline-item {
+            position: relative;
+            padding-left: 2rem;
+            border-left: 2px solid rgba(99, 102, 241, 0.3);
+            margin-bottom: 2.5rem;
+        }
+
+        .timeline-item::before {
+            content: '';
+            position: absolute;
+            left: -9px;
+            top: 0;
+            width: 16px;
+            height: 16px;
+            border-radius: 50%;
+            background: var(--accent);
+            border: 4px solid var(--bg-dark);
+        }
+
+        /* Social Media UI Mockups */
+        .instagram-gradient {
+            background: radial-gradient(circle at 30% 107%, #fdf497 0%, #fdf497 5%, #fd5949 45%, #d6249f 60%, #285AEB 90%);
+        }
+        
+        .tiktok-badge {
+            background: #000000;
+            border: 1px solid #25F4EE;
+            box-shadow: 2px 2px 0px #FE2C55;
+        }
+    </style>
+</head>
+<body class="selection:bg-indigo-500/30">
+
+    <!-- Navbar -->
+    <nav class="fixed w-full z-50 bg-slate-900/80 backdrop-blur-md border-b border-white/5">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex justify-between h-20 items-center">
+                <div class="text-2xl font-bold gradient-text text-white">Aurora NB.</div>
+                <div class="hidden md:flex space-x-8 font-medium">
+                    <a href="#home" class="nav-link text-slate-300 hover:text-white transition">Beranda</a>
+                    <a href="#projects" class="nav-link text-slate-300 hover:text-white transition">Proyek</a>
+                    <a href="#experience" class="nav-link text-slate-300 hover:text-white transition">Pengalaman</a>
+                    <a href="#achievements" class="nav-link text-slate-300 hover:text-white transition">Sertifikasi</a>
+                    <a href="#contact" class="bg-indigo-600 text-white px-6 py-2 rounded-full hover:bg-indigo-700 transition">Kontak</a>
+                </div>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section id="home" class="relative pt-40 pb-20 px-4 overflow-hidden">
+        <div class="absolute top-0 left-1/2 -translate-x-1/2 w-[1000px] h-[600px] bg-indigo-500/10 blur-[120px] rounded-full -z-10"></div>
+        <div class="max-w-7xl mx-auto flex flex-col items-center text-center">
+            <div class="relative mb-8">
+                <div class="w-48 h-48 md:w-56 md:h-56 rounded-full border-4 border-indigo-500/30 p-2 relative">
+                    <div class="w-full h-full rounded-full overflow-hidden bg-slate-800 flex items-center justify-center">
+                        <img src="foto2.png" alt="Aurora Nabila Busra" class="w-full h-full object-cover">
+                    </div>
+                </div>
+            </div>
+
+            <h1 class="text-5xl md:text-7xl font-bold text-white mb-4 tracking-tight">Aurora Nabila Busra</h1>
+            
+            <div class="flex flex-wrap justify-center gap-2 mb-6 max-w-2xl">
+                <span class="lang-badge">🇮🇩 Indonesia</span>
+                <span class="lang-badge">🇺🇸 Inggris</span>
+                <span class="lang-badge">🇹🇭 Thailand</span>
+                <span class="lang-badge">🇪🇸 Spanyol</span>
+                <span class="lang-badge">🇰🇷 Korea</span>
+                <span class="lang-badge">🇯🇵 Jepang</span>
+                <span class="lang-badge">🤟 American Sign Language</span>
+            </div>
+
+            <p class="text-xl text-slate-400 mb-10 max-w-3xl leading-relaxed">
+                <span class="text-white font-semibold">Content Creator, Video Editor, Penulis, & Designer</span> dengan penguasaan <span class="text-indigo-400">6 Bahasa & Isyarat</span>. 
+               Kini Aktif dalam membuat Konten Sosial Media dan Menulis.
+            </p>
+        </div>
+    </section>
+
+     <!-- Bagian Sejarah (Timeline) -->
+    <section id="history" class="py-24 px-4 bg-slate-900/30">
+        <div class="max-w-4xl mx-auto">
+            <h3 class="text-3xl font-bold mb-16 text-center text-white italic">Perjalanan (2020 - 2025)</h3>
+            
+            <div class="ml-4">
+                <!-- 2020 -->
+                <div class="timeline-item">
+                    <div class="glass-card p-6 rounded-2xl">
+                        <span class="text-indigo-400 font-bold text-lg">2020</span>
+                        <h4 class="text-white font-bold text-xl mt-1">Awal Ketertarikan pada Bahasa</h4>
+                        <p class="text-slate-400 mt-2 text-sm leading-relaxed">
+                            Bermula dari series-series Thai yang saya tonton saat itu, membuat hati saya tergerak mempelajari bahasa Thailand namun di saat itu saya menyadari bahwa saya harus bisa mempelajari Bahasa Inggris lebih dulu.
+                        </p>
+                    </div>
+                </div>
+
+                    <!-- 2021 -->
+                <div class="timeline-item">
+                    <div class="glass-card p-6 rounded-2xl">
+                        <span class="text-indigo-400 font-bold text-lg">2021</span>
+                        <h4 class="text-white font-bold text-xl mt-1">Mulai mempelajari Bahasa Inggris lebih dulu & Sering membaca Novel di Wattpad</h4>
+                        <p class="text-slate-400 mt-2 text-sm leading-relaxed">
+                           Saya mempelajari bahasa Inggris secara otodidak dengan hanya menggunakan Internet dan Buku yang saya beli senilai dua puluh lima ribu rupiah. Saya juga memperkuat literasi saya dengan membaca Novel di Wattpad hingga akhirnya saya membuat Cerita pendek mengenai hidup saya.
+                        </p>
+                    </div>
+                </div>
+
+                <!-- 2022 -->
+                <div class="timeline-item">
+                    <div class="glass-card p-6 rounded-2xl">
+                        <span class="text-indigo-400 font-bold text-lg">2022</span>
+                        <h4 class="text-white font-bold text-xl mt-1">Mencoba mempelajari Bahasa Thailand dan Mengeksplor bahasa-bahasa baru</h4>
+                        <p class="text-slate-400 mt-2 text-sm leading-relaxed">
+                            Saya mulai mempelajari bahasa Thailand di tahun 2022 dengan cara yang tak membosankan, yaitu mempelajari melalui musik dan saya juga Mengeksplor bahasa Baru yang saya minati yaitu bahasa Korea namun saat itu saya masih ragu dengan kemampuan yang saya miliki.
+                        </p>
+                    </div>
+                </div>
+
+                <!-- 2023 -->
+                <div class="timeline-item">
+                    <div class="glass-card p-6 rounded-2xl">
+                        <span class="text-indigo-400 font-bold text-lg">2023</span>
+                        <h4 class="text-white font-bold text-xl mt-1">Pengembangan Skiils & Penulisan</h4>
+                        <p class="text-slate-400 mt-2 text-sm leading-relaxed">
+                            Setelah saya mempelajari mengenai bahasa-bahasa baru yang saya minati, saya mulai mengembangkan skills lain seperti editing, coding, dan yang paling utama adalah menulis. Saya mulai mencoba menulis cerita pendek dan juga puisi.
+                        </p>
+                    </div>
+                </div>
+
+                <!-- 2024 -->
+                <div class="timeline-item">
+                    <div class="glass-card p-6 rounded-2xl">
+                        <span class="text-indigo-400 font-bold text-lg">2024</span>
+                        <h4 class="text-white font-bold text-xl mt-1">Karir Profesional & Digital Strategy</h4>
+                        <p class="text-slate-400 mt-2 text-sm leading-relaxed">
+                            Mendapatkan pekerjaan pertama saya setelah Internship sebagai Website Developer di Leapfactor pada Bulan Januari hingga Mei 2024 membuat Website sensorcon.co.id, saya melanjutkan karir saya sebagai Business Development di bulan Juni-Desember 2024 dengan skills English Communication, Bisnis Communication, HR Division Knowledge, dan Negotiation di PT Fadfad Fashion. Perusahaan Fashion yang dikelola secara Internasional dari berbagai Negara.
+                        </p>
+                    </div>
+                </div>
+
+                <!-- 2025 -->
+                <div class="timeline-item">
+                    <div class="glass-card p-6 rounded-2xl">
+                        <span class="text-indigo-400 font-bold text-lg">2025</span>
+                        <h4 class="text-white font-bold text-xl mt-1">Optimasi Media & Broadcasting</h4>
+                        <p class="text-slate-400 mt-2 text-sm leading-relaxed">
+                            Menjadi Host Live di CV Letah Mertua, mengasah kemampuan copywriting real-time dan strategi penjualan melalui media digital. Saat ini terus mengembangkan konten multibahasa yang inklusif dan kreatif.
+                        </p>
+                    </div>
+                </div>
+
+                 <!-- 2026 -->
+                <div class="timeline-item">
+                    <div class="glass-card p-6 rounded-2xl">
+                        <span class="text-indigo-400 font-bold text-lg">2026</span>
+                        <h4 class="text-white font-bold text-xl mt-1">Fokus pada Content Creating, Menulis, dan Pembelajaran Bahasa yang dipelajari</h4>
+                        <p class="text-slate-400 mt-2 text-sm leading-relaxed">
+                            Pencapaian pertama di Bulan Januari 2026 adalah mendapatkan Views dari Konten Media Sosial dengan jumlah Views 50K++
+                        </p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Bagian Media Sosial (Visual 16:9) -->
+    <section id="socials" class="py-24 px-4 bg-slate-900/50">
+        <div class="max-w-7xl mx-auto">
+            <h3 class="text-3xl font-bold mb-16 text-center text-white italic">Sosial Media Saya</h3>
+            
+            <div class="grid md:grid-cols-2 gap-8">
+                <!-- Instagram Card -->
+                <a href="https://www.instagram.com/20heora_/" target="_blank" class="glass-card rounded-3xl group block relative overflow-hidden">
+                    <div class="aspect-[16/9] w-full">
+                        <img src="instagram.png" alt="Instagram Visual" class="w-full h-full object-cover transition-transform duration-700 group-hover:scale-105">
+                        <div class="absolute inset-0 bg-gradient-to-t from-slate-950 via-slate-950/20 to-transparent"></div>
+                    </div>
+                    <div class="absolute bottom-0 left-0 p-8 w-full flex justify-between items-end">
+                        <div>
+                            <div class="flex items-center gap-3 mb-2">
+                                <i class="fa-brands fa-instagram text-2xl text-pink-500"></i>
+                                <span class="font-bold text-xl text-white">@20heora_</span>
+                            </div>
+                            <p class="text-slate-300 text-sm">Languages | ASL | Life Topic</p>
+                        </div>
+                        <div class="bg-white/10 backdrop-blur-md px-4 py-2 rounded-full border border-white/10 group-hover:bg-white/20 transition">
+                            <i class="fa-solid fa-arrow-up-right-from-square text-xs"></i>
+                        </div>
+                    </div>
+                </a>
+
+                <!-- TikTok Card -->
+                <a href="https://www.tiktok.com/@auroranabilab" target="_blank" class="glass-card rounded-3xl group block relative overflow-hidden">
+                    <div class="aspect-[16/9] w-full">
+                        <img src="tiktok.png" alt="TikTok Visual" class="w-full h-full object-cover transition-transform duration-700 group-hover:scale-105">
+                        <div class="absolute inset-0 bg-gradient-to-t from-slate-950 via-slate-950/20 to-transparent"></div>
+                    </div>
+                    <div class="absolute bottom-0 left-0 p-8 w-full flex justify-between items-end">
+                        <div>
+                            <div class="flex items-center gap-3 mb-2">
+                                <i class="fa-brands fa-tiktok text-2xl text-white"></i>
+                                <span class="font-bold text-xl text-white">@auroranabilab</span>
+                            </div>
+                            <p class="text-slate-300 text-sm">Languages | ASL | Life Topic | Makeup</p>
+                        </div>
+                        <div class="bg-indigo-600 px-4 py-2 rounded-full group-hover:bg-indigo-500 transition shadow-lg shadow-indigo-600/30">
+                            <i class="fa-solid fa-play text-xs"></i>
+                        </div>
+                    </div>
+                </a>
+            </div>
+        </div>
+    </section>
+
+
+    <!-- Projects Section -->
+<section id="projects" class="py-24 px-4">
+<div class="max-w-7xl mx-auto">
+<h3 class="text-3xl font-bold mb-12 text-center text-white">Proyek Terbaru</h3>
+
+    <!-- Grid Utama -->
+    <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
+        
+        <!-- Website UI 1: Baso Ammar -->
+        <div class="glass-card rounded-2xl group flex flex-col h-full overflow-hidden">
+            <div class="relative overflow-hidden aspect-video bg-slate-800">
+                <img src="fotoweb1.png" class="w-full h-full object-cover transition-transform duration-500 group-hover:scale-110">
+                <div class="absolute inset-0 bg-indigo-600/80 opacity-0 group-hover:opacity-100 transition-opacity flex items-center justify-center p-4">
+                    <p class="text-white text-sm text-center font-medium">Tampilan modern untuk dashboard manajemen kasir menggunakan Framework Laravel.</p>
+                </div>
+            </div>
+            <div class="p-6 flex-grow">
+                <h5 class="font-bold text-lg mb-2 text-white">Website Kasir UMKM - Baso Ammar</h5>
+                <p class="text-xs text-indigo-400 uppercase tracking-widest font-semibold mb-3">Pengembangan Web</p>
+            </div>
+        </div>
+
+        <!-- Website UI 2: Sensorcon -->
+        <div class="glass-card rounded-2xl group flex flex-col h-full overflow-hidden">
+            <div class="relative overflow-hidden aspect-video bg-slate-800">
+                <img src="fotoweb2.png" alt="Landing Page Portofolio" class="w-full h-full object-cover transition-transform duration-500 group-hover:scale-110">
+                <div class="absolute inset-0 bg-indigo-600/80 opacity-0 group-hover:opacity-100 transition-opacity flex items-center justify-center p-4">
+                    <p class="text-white text-sm text-center font-medium">Landing page responsif dengan menggunakan Wordpress</p>
+                </div>
+            </div>
+            <div class="p-6 flex-grow">
+                <h5 class="font-bold text-lg mb-2 text-white">Website Sensorcon</h5>
+                <p class="text-xs text-indigo-400 uppercase tracking-widest font-semibold mb-3">Pengembangan Web</p>
+            </div>
+        </div>
+
+        <!-- PROYEK BARU: Blog Wordpress -->
+        <div class="glass-card rounded-2xl group flex flex-col h-full overflow-hidden">
+            <div class="relative overflow-hidden aspect-video bg-slate-800">
+                <img src="wordpress.png" alt="Blog Wordpress" class="w-full h-full object-cover transition-transform duration-500 group-hover:scale-110">
+                <div class="absolute inset-0 bg-indigo-600/80 opacity-0 group-hover:opacity-100 transition-opacity flex items-center justify-center p-4">
+                    <p class="text-white text-sm text-center font-medium">Pengelolaan konten dan kustomisasi tema untuk blog pribadi/berita menggunakan WordPress.</p>
+                </div>
+            </div>
+            <div class="p-6 flex-grow">
+                <h5 class="font-bold text-lg mb-2 text-white">Blog WordPress</h5>
+                <p class="text-xs text-indigo-400 uppercase tracking-widest font-semibold mb-3">Content Management System</p>
+            </div>
+        </div>
+
+        <!-- Novel -->
+        <div class="glass-card rounded-2xl group flex flex-col h-full overflow-hidden">
+            <div class="relative overflow-hidden aspect-video bg-slate-800">
+                <img src="runorkill.png" alt="Novel Run Or Kill" 
+                     class="w-full h-full object-cover transition-transform duration-500 group-hover:scale-110">
+                <div class="absolute inset-0 bg-black/20"></div>
+            </div>
+            <div class="p-6 flex-grow">
+                <h5 class="font-bold text-lg mb-2 text-white italic">"Run Or Kill"</h5>
+                <p class="text-xs text-indigo-400 uppercase tracking-widest font-semibold mb-3">Novel / Wattpad</p>
+                <p class="text-sm text-slate-400">Proyek novel Run Or Kill yang memiliki genre Thriller.</p>
+            </div>
+        </div>
+
+        <!-- Video Editing -->
+        <div class="glass-card rounded-2xl group flex flex-col h-full overflow-hidden">
+            <div class="relative aspect-video overflow-hidden bg-slate-800">
+                <img src="konten1.png" alt="Video Editing" 
+                     class="w-full h-full object-cover transition-transform duration-500 group-hover:scale-110">
+            </div>
+            <div class="p-6 flex-grow">
+                <h5 class="font-bold text-lg mb-2 text-white">
+                    <i class="fa-solid fa-video mr-2 text-indigo-500"></i>Video Editing 
+                </h5>
+                <p class="text-xs text-indigo-400 uppercase tracking-widest font-semibold mb-3">Konten Sosial Media</p>
+                <p class="text-sm text-slate-400">Editing video sosial media.</p>
+            </div>
+        </div>
+
+        <!-- Desain LinkedIn -->
+        <div class="glass-card rounded-2xl group flex flex-col h-full overflow-hidden">
+            <div class="relative aspect-video overflow-hidden bg-slate-800">
+                <img src="design_linkedin.png" alt="LinkedIn Design" 
+                     class="w-full h-full object-cover transition-transform duration-500 group-hover:scale-110">
+            </div>
+            <div class="p-6 flex-grow">
+                <h5 class="font-bold text-lg mb-2 text-white">
+                    <i class="fa-brands fa-linkedin mr-2 text-indigo-500"></i>Konten LinkedIn
+                </h5>
+                <p class="text-xs text-indigo-400 uppercase tracking-widest font-semibold mb-3">Design Branding</p>
+                <p class="text-sm text-slate-400">Desain karousel dan post untuk personal branding di LinkedIn.</p>
+            </div>
+        </div>
+
+        <!-- Short Stories List -->
+        <div class="glass-card p-6 rounded-2xl h-full flex flex-col">
+            <h5 class="font-bold text-lg mb-4 text-white">
+                <i class="fa-solid fa-feather-pointed mr-2 text-indigo-500"></i>Kumpulan Cerita Pendek
+            </h5>
+            <ul class="space-y-2 text-sm text-slate-400 overflow-y-auto max-h-60">
+                <li class="flex items-start gap-2"><i class="fa-solid fa-check text-indigo-500 mt-1"></i> Titik Rindu Pada Senja Yang Redup</li>
+                <li class="flex items-start gap-2"><i class="fa-solid fa-check text-indigo-500 mt-1"></i> Bumi dan Senja </li>
+                <li class="flex items-start gap-2"><i class="fa-solid fa-check text-indigo-500 mt-1"></i> Kau yang tak pernah pudar dalam 'Ingatan'</li>
+                <li class="flex items-start gap-2"><i class="fa-solid fa-check text-indigo-500 mt-1"></i> Insieme a voi</li>
+                <li class="flex items-start gap-2"><i class="fa-solid fa-check text-indigo-500 mt-1"></i> Hanya, Namun, Kita</li>
+                <li class="flex items-start gap-2"><i class="fa-solid fa-check text-indigo-500 mt-1"></i> Aku yang hilang</li>
+                <li class="flex items-start gap-2"><i class="fa-solid fa-check text-indigo-500 mt-1"></i> Dos Buenas Familias</li>
+            </ul>
+        </div>
+
+    </div>
+</div>
+
+
+</section>
+  <section id="experience" class="py-24 px-4 bg-slate-900/50">
+    <div class="max-w-7xl mx-auto">
+        <h3 class="text-3xl font-bold mb-12 flex items-center gap-4">
+            <i class="fa-solid fa-briefcase text-indigo-500"></i> Pengalaman Kerja
+        </h3>
+        <div class="grid lg:grid-cols-3 gap-8">
+            <div class="glass-card p-8 rounded-2xl flex flex-col justify-between">
+                <div>
+                    <div class="aspect-video bg-slate-800 mb-4 rounded-xl overflow-hidden">
+                        <img src="hostlive.png" alt="Host Live" class="w-full h-full object-cover opacity-60">
+                    </div>
+                    <h4 class="font-bold text-xl text-white mb-2">Host Live - Fulltime</h4>
+                    <p class="text-indigo-400 text-sm mb-4">CV LETAH MERTUA • Juli - September 2025</p>
+                    <p class="text-slate-400 text-sm mb-6">Periklanan dan Copywriting untuk optimalisasi penjualan saat streaming secara real-time.</p>
+                </div>
+               
+            </div>
+
+            <div class="glass-card p-8 rounded-2xl flex flex-col justify-between">
+                <div>
+                    <div class="aspect-video bg-slate-800 mb-4 rounded-xl overflow-hidden">
+                        <img src="bd.png" alt="Business Development" class="w-full h-full object-cover opacity-60">
+                    </div>
+                    <h4 class="font-bold text-xl text-white mb-2">Business Development - Fulltime</h4>
+                    <p class="text-indigo-400 text-sm mb-4">PT FADFAD FASHION • Juni - Desember 2024</p>
+                    <p class="text-slate-400 text-sm mb-6">Membangun kemitraan strategis dan riset pasar mendalam di industri fashion lokal.</p>
+                </div>
+            </div>
+
+            <div class="glass-card p-8 rounded-2xl flex flex-col justify-between">
+                <div>
+                    <div class="aspect-video bg-slate-800 mb-4 rounded-xl overflow-hidden">
+                        <img src="web.png" alt="Web Dev" class="w-full h-full object-cover opacity-60">
+                    </div>
+                    <h4 class="font-bold text-xl text-white mb-2">Website Developer (Intern)</h4>
+                    <p class="text-indigo-400 text-sm mb-4">LEAPFACTOR • Januari - Mei 2024</p>
+                    <p class="text-slate-400 text-sm mb-6">Mengelola Website Sensorcon dan Membuat Design untuk media sosial Linkedin</p>
+                </div>
+                
+        </div>
+    </div>
+</section>
+
+  <!-- Achievements & Certifications Section -->
+<section id="achievements" class="py-24 px-4 bg-slate-900/20">
+    <div class="max-w-7xl mx-auto">
+        <div class="grid lg:grid-cols-2 gap-16">
+            
+            <!-- Left: Prestasi Pencapaian -->
+            <div>
+                <h3 class="text-3xl font-bold mb-12 flex items-center gap-4">
+                    <i class="fa-solid fa-trophy text-indigo-500"></i> Prestasi Utama
+                </h3>
+                <div class="grid gap-6">
+                    
+                    <!-- Juara 1 Video Creativity -->
+                    <div class="glass-card p-6 rounded-xl border-l-4 border-amber-500">
+                        <h6 class="font-bold text-white text-lg">Juara 1 Video Creativity</h6>
+                        <p class="text-xs text-slate-500 mb-4">SMK Angkasa 1 Margahayu • Bidang Multimedia</p>
+                        <div class="flex flex-wrap gap-3">
+                            <a href="https://youtu.be/TgQaYenzGmg?si=C_S-tAN2fSQFg_4Q" target="_blank" class="inline-flex items-center gap-2 px-4 py-2 bg-red-500/10 text-red-400 border border-red-500/20 rounded-lg text-xs font-bold hover:bg-red-500 hover:text-white transition-all">
+                                <i class="fa-brands fa-youtube"></i> Lihat Projek
+                            </a>
+                            <button onclick="openCert('Juara 1 Video Creativity', 'https://lh3.googleusercontent.com/d/1_yWw46kWltWrwh62ED-EDq01s8SEneNJ')" class="inline-flex items-center gap-2 px-4 py-2 bg-indigo-500/10 text-indigo-400 border border-indigo-500/20 rounded-lg text-xs font-bold hover:bg-indigo-500 hover:text-white transition-all">
+                                <i class="fa-solid fa-image"></i> Lihat Sertifikat
+                            </button>
+                        </div>
+                    </div>
+
+                    <!-- Juara 2 Content Creator -->
+                    <div class="glass-card p-6 rounded-xl border-l-4 border-slate-400">
+                        <h6 class="font-bold text-white text-lg">Juara 2 Content Creator</h6>
+                        <p class="text-xs text-slate-500 mb-4">SMK Angkasa 1 Margahayu • Communication Skills</p>
+                        <div class="flex flex-wrap gap-3">
+                            <a href="https://youtu.be/tYndIVGoNgQ?si=tYItEN2_E5wq5oYD" target="_blank" class="inline-flex items-center gap-2 px-4 py-2 bg-red-500/10 text-red-400 border border-red-500/20 rounded-lg text-xs font-bold hover:bg-red-500 hover:text-white transition-all">
+                                <i class="fa-brands fa-youtube"></i> Lihat Projek
+                            </a>
+                            <button onclick="openCert('Juara 2 Content Creator', 'https://lh3.googleusercontent.com/d/1xfwTU8Yu61EFkH364RqKCju2z0qPjVs5')" class="inline-flex items-center gap-2 px-4 py-2 bg-indigo-500/10 text-indigo-400 border border-indigo-500/20 rounded-lg text-xs font-bold hover:bg-indigo-500 hover:text-white transition-all">
+                                <i class="fa-solid fa-image"></i> Lihat Sertifikat
+                            </button>
+                        </div>
+                    </div>
+
+                    <!-- LKS Daring Storytelling -->
+                    <div class="glass-card p-6 rounded-xl border-l-4 border-indigo-500">
+                        <h6 class="font-bold text-white text-lg">LKS Daring Storytelling Jawa Barat</h6>
+                        <p class="text-xs text-slate-500 mb-4">Public Speaking & Leadership Representative</p>
+                        <div class="flex flex-wrap gap-3">
+                            <a href="https://youtu.be/6W-lbDal040" target="_blank" class="inline-flex items-center gap-2 px-4 py-2 bg-red-500/10 text-red-400 border border-red-500/20 rounded-lg text-xs font-bold hover:bg-red-500 hover:text-white transition-all">
+                                <i class="fa-brands fa-youtube"></i> Lihat Projek
+                            </a>
+                            <button onclick="openCert('LKS Daring Storytelling', 'https://lh3.googleusercontent.com/d/1_yWw46kWltWrwh62ED-EDq01s8SEneNJ')" class="inline-flex items-center gap-2 px-4 py-2 bg-indigo-500/10 text-indigo-400 border border-indigo-500/20 rounded-lg text-xs font-bold hover:bg-indigo-500 hover:text-white transition-all">
+                                <i class="fa-solid fa-image"></i> Lihat Sertifikat
+                            </button>
+                        </div>
+                    </div>
+
+                    <!-- Duta Literasi -->
+                    <div class="glass-card p-6 rounded-xl border-l-4 border-emerald-500">
+                        <h6 class="font-bold text-white text-lg">Duta Literasi "Angkasa Berbudaya"</h6>
+                        <p class="text-xs text-slate-500 mb-4">Penghargaan atas Kontribusi Budaya Baca & Tulis</p>
+                        <div class="flex flex-wrap gap-3">
+             
+                            <button onclick="openCert('Duta Literasi', 'https://lh3.googleusercontent.com/d/1_z8xsMUdNONckMgmTtmxhRLnogJIopIH')" class="inline-flex items-center gap-2 px-4 py-2 bg-indigo-500/10 text-indigo-400 border border-indigo-500/20 rounded-lg text-xs font-bold hover:bg-indigo-500 hover:text-white transition-all">
+                                <i class="fa-solid fa-image"></i> Lihat Sertifikat
+                            </button>
+                        </div>
+                    </div>
+
+                    <!-- Duta Angkasa English -->
+                    <div class="glass-card p-6 rounded-xl border-l-4 border-slate-400">
+                        <h6 class="font-bold text-white text-lg">Duta Angkasa Can Speak English</h6>
+                        <p class="text-xs text-slate-500 mb-4">SMK Angkasa 1 Margahayu • Communication Skills</p>
+                        <div class="flex flex-wrap gap-3">
+                          
+                            <button onclick="openCert('Duta Can Speak English', 'https://lh3.googleusercontent.com/d/1_s2va0rSbl-D5y4xK06hkHBL12McwM67')" class="inline-flex items-center gap-2 px-4 py-2 bg-indigo-500/10 text-indigo-400 border border-indigo-500/20 rounded-lg text-xs font-bold hover:bg-indigo-500 hover:text-white transition-all">
+                                <i class="fa-solid fa-image"></i> Lihat Sertifikat
+                            </button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+
+            <!-- Right: Sertifikasi & Kelas -->
+           <div>
+    <h3 class="text-3xl font-bold mb-12 flex items-center gap-4">
+        <i class="fa-solid fa-certificate text-indigo-500"></i> Sertifikasi & Kelas
+    </h3>
+    <div class="grid gap-4">
+
+        <div class="flex gap-4 p-4 glass-card rounded-xl">
+            <div class="w-12 h-12 rounded bg-indigo-500/20 flex items-center justify-center flex-shrink-0">
+                <i class="fa-solid fa-users-gear text-indigo-400 text-xl"></i>
+            </div>
+            <div>
+                <h6 class="font-bold text-white text-sm">Latihan Keterampilan Manajemen Mahasiswa - 2025</h6>
+                <p class="text-xs text-slate-500">Universitas Teknologi Bandung • Training</p>
+            </div>
+        </div>
+
+        <div class="flex gap-4 p-4 glass-card rounded-xl">
+            <div class="w-12 h-12 rounded bg-indigo-500/20 flex items-center justify-center flex-shrink-0">
+                <i class="fa-solid fa-graduation-cap text-indigo-400 text-xl"></i>
+            </div>
+            <div>
+                <h6 class="font-bold text-white text-sm">Kelas Keliling English Program - April 2024</h6>
+                <p class="text-xs text-slate-500">Aaron English • Event</p>
+            </div>
+        </div>
+
+        <div class="flex gap-4 p-4 glass-card rounded-xl">
+            <div class="w-12 h-12 rounded bg-indigo-500/20 flex items-center justify-center flex-shrink-0">
+                <i class="fa-solid fa-code text-indigo-400 text-xl"></i>
+            </div>
+            <div>
+                <h6 class="font-bold text-white text-sm">Intro to Software Engineering - Oktober 2023</h6>
+                <p class="text-xs text-slate-500">Revou • Bootcamp</p>
+            </div>
+        </div>
+
+        <div class="flex gap-4 p-4 glass-card rounded-xl">
+            <div class="w-12 h-12 rounded bg-indigo-500/20 flex items-center justify-center flex-shrink-0">
+                <i class="fa-solid fa-graduation-cap text-indigo-400 text-xl"></i>
+            </div>
+            <div>
+                <h6 class="font-bold text-white text-sm">Basic English & Project Planning - Oktober 2023</h6>
+                <p class="text-xs text-slate-500">E-learning MySkill • Class</p>
+            </div>
+        </div>
+
+        <div class="flex gap-4 p-4 glass-card rounded-xl">
+            <div class="w-12 h-12 rounded bg-indigo-500/20 flex items-center justify-center flex-shrink-0">
+                <i class="fa-solid fa-brain text-indigo-400 text-xl"></i>
+            </div>
+            <div>
+                <h6 class="font-bold text-white text-sm">Critical & System Thinking - Oktober 2023</h6>
+                <p class="text-xs text-slate-500">Sertifikat MySkill • Class</p>
+            </div>
+        </div>
+
+        <div class="flex gap-4 p-4 glass-card rounded-xl">
+            <div class="w-12 h-12 rounded bg-indigo-500/20 flex items-center justify-center flex-shrink-0">
+                <i class="fa-solid fa-hand-holding-heart text-indigo-400 text-xl"></i>
+            </div>
+            <div>
+                <h6 class="font-bold text-white text-sm">Handling Poverty for a More Advanced Indonesia - November 2022</h6>
+                <p class="text-xs text-slate-500">Sertifikat • Professional Training</p>
+            </div>
+        </div>
+
+        <div class="flex gap-4 p-4 glass-card rounded-xl">
+            <div class="w-12 h-12 rounded bg-indigo-500/20 flex items-center justify-center flex-shrink-0">
+                <i class="fa-solid fa-book-open text-indigo-400 text-xl"></i>
+            </div>
+            <div>
+                <h6 class="font-bold text-white text-sm">Local Academic Training - 2022</h6>
+                <p class="text-xs text-slate-500">Universitas Kristen Maranatha • Workshop</p>
+            </div>
+        </div>
+
+    </div>
+</div>
+
+    <!-- Modal Struktur -->
+    <div id="certModal" class="fixed inset-0 z-[100] hidden items-center justify-center bg-slate-950/90 backdrop-blur-sm p-4" onclick="closeCert()">
+        <div class="relative max-w-4xl w-full bg-slate-900 rounded-2xl p-2 border border-white/10 shadow-2xl" onclick="event.stopPropagation()">
+            <button onclick="closeCert()" class="absolute -top-12 right-0 text-white text-4xl hover:text-indigo-400 transition">&times;</button>
+            <div class="overflow-hidden rounded-xl bg-slate-800">
+                <img id="certImg" src="" alt="Sertifikat" class="w-full h-auto max-h-[80vh] object-contain mx-auto">
+            </div>
+            <div class="p-4 text-center">
+                <h4 id="certTitle" class="text-white font-bold text-lg"></h4>
+            </div>
+        </div>
+    </div>
+</section>
+
+<script>
+    function openCert(title, imgUrl) {
+        const modal = document.getElementById('certModal');
+        const modalImg = document.getElementById('certImg');
+        const modalTitle = document.getElementById('certTitle');
+        
+        modalImg.src = imgUrl;
+        modalTitle.innerText = title;
+        modal.classList.remove('hidden');
+        modal.classList.add('flex');
+        document.body.style.overflow = 'hidden';
+    }
+
+    function closeCert() {
+        const modal = document.getElementById('certModal');
+        modal.classList.add('hidden');
+        modal.classList.remove('flex');
+        document.body.style.overflow = 'auto';
+    }
+</script>
+           
+
+            
+
+   <!-- Contact & Writing Section -->
+<section id="contact" class="py-24 px-4 text-center">
+    <div class="max-w-4xl mx-auto glass-card p-12 rounded-[3rem] border-white/10 relative overflow-hidden">
+        <h3 class="text-3xl font-bold mb-6 text-white italic">Make a Connection with me!</h3>
+        <p class="text-slate-400 mb-10">Berikut Platform yang saya gunakan!</p>
+        
+        <!-- Social Buttons (Medium, Wattpad, Email) -->
+        <div class="flex flex-wrap justify-center gap-4 mb-12">
+            <a href="https://medium.com/@auroranabilab" target="_blank" class="px-6 py-3 bg-white/5 rounded-full hover:bg-white/10 transition flex items-center gap-2 text-white">
+                <i class="fa-brands fa-medium"></i> Medium
+            </a>
+            <a href="https://www.wattpad.com/user/auroranabil4" target="_blank" class="px-6 py-3 bg-white/5 rounded-full hover:bg-white/10 transition flex items-center gap-2 text-orange-400">
+                <i class="fa-brands fa-wattpad text-orange-500"></i> Wattpad
+            </a>
+          <a href="mailto:auroranabilab@gmail.com" 
+   class="cursor-pointer px-6 py-3 bg-indigo-600 rounded-full hover:bg-indigo-700 transition flex items-center gap-2 text-white shadow-lg shadow-indigo-600/20"
+   style="display: inline-flex;">
+    <i class="fa-solid fa-envelope"></i> Email Me
+</a>
+        </div>
+
+        <!-- Social Icons (LinkedIn, Instagram, TikTok, YouTube, Spotify) -->
+        <div class="flex justify-center flex-wrap gap-8">
+            <a href="https://www.linkedin.com/in/auroranabilab/" target="_blank" class="text-slate-500 hover:text-indigo-400 transition text-3xl">
+                <i class="fa-brands fa-linkedin"></i>
+            </a>
+            <a href="https://www.instagram.com/20heora_/" target="_blank" class="text-slate-500 hover:text-pink-400 transition text-3xl">
+                <i class="fa-brands fa-instagram"></i>
+            </a>
+            <a href="https://www.tiktok.com/@auroranabilab" target="_blank" class="text-slate-500 hover:text-white transition text-3xl">
+                <i class="fa-brands fa-tiktok"></i>
+            </a>
+            <a href="https://www.youtube.com/@auroranabilab" target="_blank" class="text-slate-500 hover:text-red-500 transition text-3xl">
+                <i class="fa-brands fa-youtube"></i>
+            </a>
+            <a href="https://open.spotify.com/show/4ZQRtLoB5Mf1xLGAdbkW3x?si=pEmYjzslQ-Odm6p-GETdWg" target="_blank" class="text-slate-500 hover:text-green-500 transition text-3xl">
+                <i class="fa-brands fa-spotify"></i>
+            </a>
+        </div>
+    </div>
+</section>
+
+    <footer class="py-10 text-slate-600 text-center border-t border-white/5">
+        <p class="text-sm uppercase tracking-widest">© 2026 Aurora Nabila Busra • Portofolio Profesional</p>
+    </footer>
+
+</body>
+</html>
